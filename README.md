@@ -62,6 +62,8 @@ backend & AI-systems engineer in bengaluru. i like the layer where software meet
 
 <sub>in review</sub>
 
+- 🔄 **[anmolkapil/plexo#351](https://github.com/anmolkapil/plexo/pull/351)**: Align the search shortcut with the download search text
+- 🔄 **[anmolkapil/plexo#350](https://github.com/anmolkapil/plexo/pull/350)**: Explain Windows Smart App Control blocks separately from SmartScreen
 - 🔄 **[jexp/relate-ideas#5](https://github.com/jexp/relate-ideas/pull/5)**: Add Segue (built): the documented path between any two musicians
 - 🔄 **[neuralink/tsui#37](https://github.com/neuralink/tsui/pull/37)**: Add a help screen
 - 🔄 **[neuralink/tsui#36](https://github.com/neuralink/tsui/pull/36)**: Explain the NeedsMachineAuth state
