@@ -62,6 +62,8 @@ backend & AI-systems engineer in bengaluru. i like the layer where software meet
 
 <sub>in review</sub>
 
+- 🔄 **[anmolkapil/plexo#353](https://github.com/anmolkapil/plexo/pull/353)**: Let Windows and Linux users quit on close when idle
+- 🔄 **[anmolkapil/plexo#352](https://github.com/anmolkapil/plexo/pull/352)**: Fix Windows nightly by targeting the Electron main process in the failed-save test
 - 🔄 **[anmolkapil/plexo#351](https://github.com/anmolkapil/plexo/pull/351)**: Align the search shortcut with the download search text
 - 🔄 **[anmolkapil/plexo#350](https://github.com/anmolkapil/plexo/pull/350)**: Explain Windows Smart App Control blocks separately from SmartScreen
 - 🔄 **[jexp/relate-ideas#5](https://github.com/jexp/relate-ideas/pull/5)**: Add Segue (built): the documented path between any two musicians
